@@ -59,7 +59,7 @@ transformers==4.51.3
 types-requests==2.32.0.20250328
 typing-inspection==0.4.0
 typing_extensions==4.13.2
-urllib3==2.4.0
+urllib3==2.6.3
 wcwidth==0.2.13
 web3==7.10.0
 websockets==15.0.1
